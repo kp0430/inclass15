@@ -1,0 +1,67 @@
+{
+  "project_info": {
+    "project_number": "695207975863",
+    "project_id": "inventory-app-kevin",
+    "storage_bucket": "inventory-app-kevin.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:695207975863:android:b7ea844652fa1fde17e632",
+        "android_client_info": {
+          "package_name": "com.example.inclass15"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC04DdATMlJlDUYsg3w-DnKU97k1ZVpg20"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:695207975863:android:f44b096b19f575be17e632",
+        "android_client_info": {
+          "package_name": "com.example.inclass15v1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC04DdATMlJlDUYsg3w-DnKU97k1ZVpg20"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:695207975863:android:a65e1a3c14ce3b1e17e632",
+        "android_client_info": {
+          "package_name": "com.example.inventorymgmt"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC04DdATMlJlDUYsg3w-DnKU97k1ZVpg20"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
